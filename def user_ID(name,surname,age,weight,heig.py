@@ -48,3 +48,4 @@ def user_info():
     return name, surname, age, gender, weight, height
 
 user_info()
+print("test")
